@@ -4,11 +4,12 @@ Based on CCDEF format, specifically [data format](https://conduitlab.github.io/c
 ## Root Group Structure
 We will follow CCDEF for the continuous monitoring data. The root group '/' contains two subgroups, "/Numerics" and "/Waveforms".
 * No mapping- signal name standards
-* Waveforms: periodic signals > 50 Hz
-* Numerics: periodic signals < 50 Hz
+* No clinical - in OMOp
 * typical root metadata: ***
 ## Waveform/numeric structure
 * contain channels
+* Waveforms: periodic signals > 50 Hz
+* Numerics: periodic signals < 50 Hz
 * typical channelgroup metadata: ***
 ## Channel Group Structure
 * Each channel is either subgroup of WF or Num
