@@ -6,6 +6,10 @@ We will follow CCDEF for the continuous monitoring data. The root group '/' cont
 * No mapping- signal name standards
 * Waveforms: periodic signals > 50 Hz
 * Numerics: periodic signals < 50 Hz
+* typical root metadata: ***
+## Waveform/numeric structure
+* contain channels
+* typical channelgroup metadata: ***
 ## Channel Group Structure
 * Each channel is either subgroup of WF or Num
 * Channels have standard names
