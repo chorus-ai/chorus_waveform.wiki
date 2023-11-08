@@ -3,7 +3,7 @@
 Based on CCDEF format, specifically [data format](https://conduitlab.github.io/ccdef/format.html) and [groups](https://conduitlab.github.io/ccdef/groups.html).
 
 ## Root Group Structure
-### /numerics and /waveforms
+### /numerics and /waveforms groups
 HDF5s are organized into groups and datasets, much like files and folders in hierarchical file systems. We will follow CCDEF for the continuous monitoring data. The root group '/' contains two subgroups, "/numerics" and "/waveforms". Each contains a set of datasets corresponding to Waveform and Numeric/Vital Sign data. 
 
 ### /mapping dataset
