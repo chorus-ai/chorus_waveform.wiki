@@ -22,3 +22,6 @@ CCDEF also includes a '/clinical' group in the standard. Ordinarily, this would 
 Each channel group ('/waveforms' and '/numerics') contains a set of datasets, each corresponding to a specific data stream. According to CCDEF, waveforms are designated as  For instance, a heart rate vital sign would be '/numerics/HR', while a ECG-III lead would be '/waveforms/ECG-III'. Generally, CCDEF defines a waveform as any periodic signal recorded faster than 50Hz, while a numeric signal is anything slower than 50Hz. Practically, numerics will be continuous vital signs from the bedside monitors, while waveforms will be the underlying waveforms available from the bedside monitors.
 
 ### File metadata to record in channel group: 
+
+## To Add
+* derived signals?
