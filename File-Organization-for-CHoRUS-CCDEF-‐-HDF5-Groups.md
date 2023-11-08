@@ -11,7 +11,7 @@ In CCDEF, an optional root group Mapping dataset is allowed. For CHoRUS, sites a
 ### /clinical group inclusion
 CCDEF also includes a "/clinical" group in the standard. Ordinarily, this would hold linked information from the EHR, but we are storing that information in OMOP. Deeper links between the CCDEF and OMOP representations are possible and useful, to be determined in collaboration with OHDSI representatives.
 
-###File metadata to record at root group:
+### File metadata to record at root group:
 * File start/stop, timezone information if datetimes
 * HDF5 version
 * Converter build information?
