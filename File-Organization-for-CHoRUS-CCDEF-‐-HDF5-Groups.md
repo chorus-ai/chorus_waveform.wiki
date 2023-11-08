@@ -4,7 +4,7 @@ Based on CCDEF format, specifically [data format](https://conduitlab.github.io/c
 
 ## Root Group Structure
 ### /numerics and /waveforms groups
-HDF5s are organized into groups and datasets, much like files and folders in hierarchical file systems. Notation is borrowed from file system paths We will follow CCDEF for the continuous monitoring data. The root group '/' contains two subgroups, '/numerics' and '/waveforms'. Each contains a set of datasets corresponding to Waveform and Numeric/Vital Sign data. 
+HDF5s are organized into groups and datasets, much like files and folders in hierarchical file systems. Notation is borrowed from file system paths. We will follow CCDEF for the continuous monitoring data. The root group '/' contains two subgroups, '/numerics' and '/waveforms'. Each contains a set of datasets corresponding to Waveform and Numeric/Vital Sign data. 
 
 ### /mapping dataset
 In CCDEF, an optional root group '/mapping' dataset is allowed. For CHoRUS, sites are connected enough that we can define a standard vocabulary for signals to be implemented during the conversion process. This renders the mapping table entirely optional; it could be useful to map signals (even with standard names) to standard codes (i.e. LOINC) when possible and store this data within the file.
