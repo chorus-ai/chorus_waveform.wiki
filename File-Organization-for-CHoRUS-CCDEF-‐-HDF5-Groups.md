@@ -16,6 +16,7 @@ CCDEF also includes a '/clinical' group in the standard. Ordinarily, this would 
 * File start/stop, timezone information if datetimes
 * HDF5 version
 * Converter build information?
+* CCDEF version
 
 ## Waveform/Numerics structure
 ### Channel datasets
